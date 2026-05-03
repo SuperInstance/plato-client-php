@@ -1,0 +1,30 @@
+{
+    "name": "superinstance/plato-client-php",
+    "description": "PHP client library for PLATO room servers — submit tiles, query knowledge, manage rooms",
+    "type": "library",
+    "license": "MIT",
+    "minimum-stability": "stable",
+    "prefer-stable": true,
+    "require": {
+        "php": ">=8.0"
+    },
+    "autoload": {
+        "psr-4": {
+            "SuperInstance\\PlatoClient\\": "src/"
+        }
+    },
+    "require-dev": {
+        "phpunit/phpunit": "^9.0"
+    },
+    "scripts": {
+        "test": "phpunit"
+    },
+    "keywords": [
+        "plato",
+        "knowledge-base",
+        "tile",
+        "room",
+        "fleet",
+        "cocapn"
+    ]
+}
